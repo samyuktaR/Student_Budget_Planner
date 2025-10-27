@@ -166,3 +166,5 @@ C:\Users\samyu\OneDrive\Documents\student_budget_planner\server\obj\Debug\net9.0
 C:\Users\samyu\OneDrive\Documents\student_budget_planner\server\obj\Debug\net9.0\server.pdb
 C:\Users\samyu\OneDrive\Documents\student_budget_planner\server\obj\Debug\net9.0\server.genruntimeconfig.cache
 C:\Users\samyu\OneDrive\Documents\student_budget_planner\server\obj\Debug\net9.0\ref\server.dll
+C:\Users\samyu\OneDrive\Documents\student_budget_planner\server\obj\Debug\net9.0\server.sourcelink.json
+C:\Users\samyu\OneDrive\Documents\student_budget_planner\server\bin\Debug\net9.0\Newtonsoft.Json.dll
